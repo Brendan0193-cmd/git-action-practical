@@ -30,7 +30,13 @@ jobs:
       run: |
         # run python script
         python extractor.py --file cookbook.pdf
-  
+    - name: Build Images
+    - name: Push to Docker Hub
+      uses: docker/build-push-action@v5
+      with:
+        context: .
+        push: true
+        tags: ${{ secrets.bren182 }}/python-app:latest
 
     
           
