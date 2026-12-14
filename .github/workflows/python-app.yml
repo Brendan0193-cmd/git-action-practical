@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: @actions/checkout@v7 # use the pre-existing github actions to check out the code
+    - uses: @actions/checkoutv7 # use the pre-existing github actions to check out the code
     - name: Set up Python 3.13
       uses: @actions/setup-python@v4 # use the pre-existing github actions to set up python 3.13
       with:
